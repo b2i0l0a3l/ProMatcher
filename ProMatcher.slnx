@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProMatcher.Application/ProMatcher.Application.csproj" />
+  <Project Path="ProMatcher.Core/ProMatcher.Core.csproj" />
+  <Project Path="ProMatcher.Infrasturcture/ProMatcher.Infrasturcture.csproj" />
+  <Project Path="ProMatcher/ProMatcher.csproj" />
+</Solution>
